@@ -138,31 +138,31 @@ Seven pages, in order. Every file sits in the repo root.
 
 ### P1 Executive
 
-![P1 Executive](screenshots-p1-executive.png)
+![P1 Executive](WhatsApp%20Image%202026-12-11%20at%204.57.00%20PM.jpeg)
 
 ### P2 Trends
 
-![P2 Trends](screenshots-p2-trends.png)
+![P2 Trends](WhatsApp%20Image%202026-12-11%20at%204.57.01%20PM.jpeg)
 
 ### P3 Geography
 
-![P3 Geography](screenshots-p3-geography.png)
+![P3 Geography](WhatsApp%20Image%202026-12-11%20at%204.57.03%20PM.jpeg)
 
 ### P4 Products
 
-![P4 Products](screenshots-p4-products.png)
+![P4 Products](WhatsApp%20Image%202026-12-11%20at%204.57.04%20PM.jpeg)
 
 ### P5 Price Intel
 
-![P5 Price Intel](screenshots-p5-price-intelligence.png)
+![P5 Price Intel](WhatsApp%20Image%202026-12-11%20at%204.57.05%20PM.jpeg)
 
 ### P6 Benchmark
 
-![P6 Benchmark](screenshots-p6-benchmark.png)
+![P6 Benchmark](WhatsApp%20Image%202026-12-11%20at%204.57.07%20PM.jpeg)
 
 ### P7 Vision 2030
 
-![P7 Vision 2030](screenshots-p7-vision2030.png)
+![P7 Vision 2030](WhatsApp%20Image%202026-12-11%20at%204.57.08%20PM.jpeg)
 
 ## Notes and limits
 
